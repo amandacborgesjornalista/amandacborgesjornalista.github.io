@@ -294,6 +294,10 @@ section{ padding:6rem 0; }
   max-width:20ch;
   letter-spacing:-0.01em;
 }
+.section-head h2.nowrap{ white-space:nowrap; }
+@media (max-width: 480px){
+  .section-head h2.nowrap{ font-size:clamp(1.1rem, 4.6vw, 1.45rem); }
+}
 
 .reveal{
   opacity:0;
@@ -1026,6 +1030,12 @@ a.area-row:hover .area-name{ color:var(--teal-deep); }
   transition:color 0.25s ease;
 }
 .ig-link:hover{ color:var(--teal-deep); }
+.ig-meta.solo{ justify-content:flex-end; }
+
+/* ---------- JORNALISMO: grid de reels (4 colunas) ---------- */
+.video-grid--reels{ column-count:3; }
+@media (max-width: 860px){ .video-grid--reels{ column-count:2; } }
+@media (max-width: 480px){ .video-grid--reels{ column-count:1; } }
 
 /* ---------- PHOTO SESSIONS (ensaios reais) ---------- */
 .photo-session{ margin-top:0; }

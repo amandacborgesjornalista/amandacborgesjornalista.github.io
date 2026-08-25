@@ -304,6 +304,10 @@ section{ padding:6rem 0; }
   max-width:20ch;
   letter-spacing:-0.01em;
 }
+.section-head h2.nowrap{ white-space:nowrap; }
+@media (max-width: 480px){
+  .section-head h2.nowrap{ font-size:clamp(1.1rem, 4.6vw, 1.45rem); }
+}
 
 .reveal{
   opacity:0;
@@ -1036,6 +1040,12 @@ a.area-row:hover .area-name{ color:var(--teal-deep); }
   transition:color 0.25s ease;
 }
 .ig-link:hover{ color:var(--teal-deep); }
+.ig-meta.solo{ justify-content:flex-end; }
+
+/* ---------- JORNALISMO: grid de reels (4 colunas) ---------- */
+.video-grid--reels{ column-count:3; }
+@media (max-width: 860px){ .video-grid--reels{ column-count:2; } }
+@media (max-width: 480px){ .video-grid--reels{ column-count:1; } }
 
 /* ---------- PHOTO SESSIONS (ensaios reais) ---------- */
 .photo-session{ margin-top:0; }
@@ -1268,7 +1278,7 @@ a.area-row:hover .area-name{ color:var(--teal-deep); }
       </div>
 
       <p class="eyebrow"><span class="dot teal"></span>Área de atuação</p>
-      <p class="lede" style="margin-top:1rem;">Amanda sem jornalismo não é Amanda. Por isso, aqui você lerá algumas das minhas produções favoritas. Tenho experiência com hard news assim como com pautas de gaveta. Gosto de jornalismo aprofundado, social e que coloquem as pessoas no centro dos acontecimentos.</p>
+      <p class="lede" style="margin-top:1rem;">Amanda sem jornalismo não é Amanda. Tenho experiência com hard news assim como com pautas de gaveta. Gosto de jornalismo aprofundado, social e que coloquem as pessoas no centro dos acontecimentos.</p>
 
       <div class="area-tags" style="margin-top:1.8rem;">
         <span>Reportagem</span><span>Entrevista</span><span>Pauta &amp; Apuração</span><span>Redação</span>
@@ -1276,11 +1286,23 @@ a.area-row:hover .area-name{ color:var(--teal-deep); }
     </div>
   </section>
 
+  <!-- JORNALISMO NAS REDES SOCIAIS -->
+  <section class="video-section">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow"><span class="dot teal"></span>Trabalhos</p>
+        <h2 class="nowrap">Jornalismo nas redes sociais</h2>
+      </div>
+      <div class="video-grid video-grid--reels reveal" id="jornalismoInstagramGrid"></div>
+    </div>
+  </section>
+
+  <!-- REPORTAGENS EM TEXTO -->
   <section class="works">
     <div class="wrap">
       <div class="section-head reveal">
         <p class="eyebrow"><span class="dot teal"></span>Trabalhos</p>
-        <h2>Matérias publicadas</h2>
+        <h2>Reportagens em texto</h2>
       </div>
       <div class="work-list reveal">
         <div class="work-item has-thumb">
@@ -1324,6 +1346,66 @@ a.area-row:hover .area-name{ color:var(--teal-deep); }
           </div>
         </div>
         <div class="work-item has-thumb">
+          <div class="work-thumb">
+            <img src="https://redesuldenoticias.com.br/content/uploads/2025/06/1024-X-680-1.png" alt="Acusação pede prisão preventiva de homem que confessou matar Everton Madureira" loading="lazy">
+          </div>
+          <div class="work-body">
+            <span class="work-kicker"><span class="dot teal"></span>Portal Rede Sul de Notícias</span>
+            <a class="work-title" href="https://redesuldenoticias.com.br/noticias/acusacao-pede-prisao-preventiva-de-homem-que-confessou-matar-everton-madureira/" target="_blank" rel="noopener">Acusação pede prisão preventiva de homem que confessou matar Everton Madureira <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+            <p class="work-desc">Cobertura policial da audiência em que o Ministério Público pediu a prisão preventiva do homem que confessou matar Everton Madureira.</p>
+          </div>
+        </div>
+        <div class="work-item has-thumb">
+          <div class="work-thumb">
+            <img src="https://redesuldenoticias.com.br/content/uploads/2026/04/Design-sem-nome-7.jpg" alt="Grupo &quot;Idosos Vaidosos&quot; promove saúde e autonomia na terceira idade" loading="lazy">
+          </div>
+          <div class="work-body">
+            <span class="work-kicker"><span class="dot teal"></span>Portal Rede Sul de Notícias</span>
+            <a class="work-title" href="https://redesuldenoticias.com.br/noticias/grupo-idosos-vaidosos-promove-saude-e-autonomia-na-terceira-idade/" target="_blank" rel="noopener">Grupo "Idosos Vaidosos" promove saúde e autonomia na terceira idade <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+            <p class="work-desc">Reportagem sobre o projeto que reúne idosos para promover saúde, autoestima e autonomia na terceira idade.</p>
+          </div>
+        </div>
+        <div class="work-item has-thumb">
+          <div class="work-thumb">
+            <img src="https://congressoabraji.wordpress.com/wp-content/uploads/2026/07/4.jpg" alt="Proximidade com a população é fundamental para cobrir segurança pública" loading="lazy">
+          </div>
+          <div class="work-body">
+            <span class="work-kicker"><span class="dot teal"></span>Abraji · Congresso Internacional de Jornalismo Investigativo</span>
+            <a class="work-title" href="https://congressoabraji.wordpress.com/2026/07/30/proximidade-com-a-populacao-e-fundamental-para-cobrir-seguranca-publica/" target="_blank" rel="noopener">Proximidade com a população é fundamental para cobrir segurança pública <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+            <p class="work-desc">Cobertura de palestra do Congresso Internacional de Jornalismo Investigativo da Abraji sobre os desafios da cobertura de segurança pública.</p>
+          </div>
+        </div>
+        <div class="work-item has-thumb">
+          <div class="work-thumb">
+            <img src="https://i0.wp.com/congressoabraji.wordpress.com/wp-content/uploads/2024/07/como-investigar-ruralistas-historias-de-violencia-e-destruicao-ambiental-twitter-e-blog.png" alt=""Uma mistura de política, religião, fundamentalismo e agronegócio", provoca Daniel Camargos, da Repórter Brasil" loading="lazy">
+          </div>
+          <div class="work-body">
+            <span class="work-kicker"><span class="dot teal"></span>Abraji · Congresso Internacional de Jornalismo Investigativo</span>
+            <a class="work-title" href="https://congressoabraji.wordpress.com/2024/07/13/uma-mistura-de-politica-religiao-fundamentalismo-e-agronegocio-provoca-daniel-camargos-da-reporter-brasil/" target="_blank" rel="noopener">"Uma mistura de política, religião, fundamentalismo e agronegócio", provoca Daniel Camargos, da Repórter Brasil <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+            <p class="work-desc">Cobertura de uma palestra sobre jornalismo ambiental e investigação de crimes contra o meio ambiente, durante o 19º Congresso Internacional de Jornalismo Investigativo da Abraji.</p>
+          </div>
+        </div>
+        <div class="work-item has-thumb">
+          <div class="work-thumb">
+            <img src="https://redesuldenoticias.com.br/content/uploads/2026/04/Design-sem-nome.jpg" alt="Ônibus é assaltado na BR-277 e passageiros são deixados em área rural" loading="lazy">
+          </div>
+          <div class="work-body">
+            <span class="work-kicker"><span class="dot teal"></span>Portal Rede Sul de Notícias</span>
+            <a class="work-title" href="https://redesuldenoticias.com.br/noticias/onibus-e-assaltado-na-br-277-e-passageiros-sao-deixados-em-area-rural/" target="_blank" rel="noopener">Ônibus é assaltado na BR-277 e passageiros são deixados em área rural <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+            <p class="work-desc">Cobertura policial do assalto a um ônibus na BR-277, com relatos sobre os passageiros deixados em uma área rural.</p>
+          </div>
+        </div>
+        <div class="work-item has-thumb">
+          <div class="work-thumb">
+            <img src="https://redesuldenoticias.com.br/content/uploads/2025/08/1024-X-680-9.jpg" alt="Preços da batata, óleo de soja, café e carne caem em Guarapuava" loading="lazy">
+          </div>
+          <div class="work-body">
+            <span class="work-kicker"><span class="dot teal"></span>Portal Rede Sul de Notícias</span>
+            <a class="work-title" href="https://redesuldenoticias.com.br/noticias/precos-da-batata-oleo-de-soja-cafe-e-carne-caem-em-guarapuava/" target="_blank" rel="noopener">Preços da batata, óleo de soja, café e carne caem em Guarapuava <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+            <p class="work-desc">Reportagem sobre a queda nos preços de alimentos em Guarapuava, com dados da pesquisa mensal da cesta básica.</p>
+          </div>
+        </div>
+        <div class="work-item has-thumb">
           <div class="work-thumb placeholder">
             <svg viewBox="0 0 24 24"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.5"/></svg>
           </div>
@@ -1354,7 +1436,6 @@ a.area-row:hover .area-name{ color:var(--teal-deep); }
           </div>
         </div>
       </div>
-      <p class="works-note">* Espaços reservados — substitua os títulos acima pelos links reais dos seus trabalhos.</p>
     </div>
   </section>
 
@@ -1745,7 +1826,6 @@ a.area-row:hover .area-name{ color:var(--teal-deep); }
           </div>
         </div>
       </div>
-      <p class="works-note">* Espaços reservados — substitua os títulos acima pelos links reais dos seus trabalhos.</p>
     </div>
   </section>
 
@@ -2105,6 +2185,55 @@ function renderInstagramGrid() {
 }
 
 document.addEventListener('DOMContentLoaded', renderInstagramGrid);
+
+// ---------- Jornalismo: Instagram (vídeos verticais) ----------
+const JORNALISMO_INSTAGRAM_FEED = [
+  'https://www.instagram.com/reels/DMQsgQQRDb_/',
+  'https://www.instagram.com/reel/DbgIecPDAK5/',
+  'https://www.instagram.com/reel/DPEwedfDlaG/',
+  'https://www.instagram.com/p/DPSOsSqDggX/',
+  'https://www.instagram.com/reel/DWEV1yOgdnD/?igsi=amRwdzM3OG1mbWYw',
+  'https://www.instagram.com/reel/DWHpk6NAdSX/?igsi=MXNnaW1qcXY4YzRkNQ==',
+  'https://www.instagram.com/reel/DWXJ2ZpkqS6/?igsi=MTR4cGoyaGlqMHd5aw==',
+  'https://www.instagram.com/reel/DVrON4aAWOL/?igsi=MXZ5aG52bnoxbWdleQ==',
+  'https://www.instagram.com/reel/DWCQc9RgeB5/?igsi=MXZoeXVpZDBpMXl2aA=='
+];
+
+function renderJornalismoInstagramGrid() {
+  const grid = document.getElementById('jornalismoInstagramGrid');
+  if (!grid || grid.dataset.rendered) return;
+  grid.dataset.rendered = 'true';
+
+  JORNALISMO_INSTAGRAM_FEED.forEach(url => {
+    const match = url.match(/\/(p|reel|reels)\/([^/?]+)/);
+    if (!match) return;
+    const shortcode = match[2];
+    const rawType = match[1];
+    const embedType = (rawType === 'reel' || rawType === 'reels') ? 'reel' : 'p';
+
+    const card = document.createElement('div');
+    card.className = 'ig-card';
+
+    const frame = document.createElement('div');
+    frame.className = 'ig-frame is-reel'; // vídeos verticais (9:16)
+
+    const iframe = document.createElement('iframe');
+    iframe.src = `https://www.instagram.com/${embedType}/${shortcode}/embed/`;
+    iframe.loading = 'lazy';
+    iframe.allow = 'fullscreen';
+    frame.appendChild(iframe);
+
+    const meta = document.createElement('div');
+    meta.className = 'ig-meta solo';
+    meta.innerHTML = `<a class="ig-link" href="${url}" target="_blank" rel="noopener">Abrir no Instagram ↗</a>`;
+
+    card.appendChild(frame);
+    card.appendChild(meta);
+    grid.appendChild(card);
+  });
+}
+
+document.addEventListener('DOMContentLoaded', renderJornalismoInstagramGrid);
 
 // ---------- Brands (Marcas) ----------
 const BRANDS = [
